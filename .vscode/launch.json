@@ -6,7 +6,7 @@
     "configurations": [
         
         {
-            "name": "Python Debugger: Django",
+            "name": "Python: Django",
             "type": "debugpy",
             "request": "launch",
             "args": [
